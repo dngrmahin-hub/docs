@@ -84,3 +84,39 @@ For more information, see:
 ## Next steps
 
 Now that you know how to discover projects on {% data variables.product.github %}, you can browse repositories and topics, save interesting work with stars, and follow people or organizations whose work you want to keep up with.
+
+
+# Hi there, I'm Mahin (DEV MAHIN) 👋
+### Founder & Lead Developer at **MAX Studio**
+
+I am a 17-year-old software developer passionate about building fast web apps, native mobile solutions, and smart automation tools. Through my brand **MAX**, I focus on turning ideas into clean, reliable, and high-performing digital products.
+
+🌐 **Portfolio:** [max-mahin.pages.dev](https://max-mahin.pages.dev)
+
+---
+
+### 🚀 What I Build
+- **Web & E-Commerce:** Responsive websites, custom web apps, and automated online stores.
+- **Mobile Apps:** Native Android apps and competitive gaming platforms.
+- **Bots & AI:** Custom automation scripts, Telegram bots, backend APIs, and AI-powered tools.
+- **Design & Cloud:** Motion graphics, edge deployment, and web security optimization.
+
+---
+
+### 🛠️ Tech Stack & Tools
+- **Languages:** HTML5, CSS3, JavaScript, TypeScript, Python, Java, Kotlin
+- **Frameworks & Web:** React, Next.js, Node.js, Tailwind CSS
+- **Mobile & Cloud:** Android Studio, Firebase, Cloudflare, Git & GitHub
+- **AI & Creative:** Gemini AI, REST APIs, Figma, After Effects
+
+---
+
+### 📫 Connect With Me
+- **Website:** [https://max-mahin.pages.dev](https://max-mahin.pages.dev)
+- **Telegram:** [@dngrmahin](https://t.me)
+- **YouTube:** [@max_dev_mahin](https://youtube.com)
+- **TikTok:** [@developer_mahin_sir](https://tiktok.com)
+
+---
+
+*Engineered for speed and precision by **DEV MAHIN**.*
